@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">AKB</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h1>Contact Me</h1>
+
+    <div class="card">
+        <form action="mailto: anilkumarbattineni169@gmail.com" method="post" enctype="text/plain">
+            <label>Name</label>
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <label>Message</label>
+            <textarea name="message" placeholder="Write your message..." required></textarea>
+
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Email</h2>
+        <p style="color:var(--muted);">
+            anilkumarbattineni169@gmail.com
+        </p>
+
+        <h2>Location</h2>
+        <p style="color:var(--muted);">
+            Hyderabd
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2025 • anil kumar battinei — All Rights Reserved
+</footer>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script>
+ScrollReveal().reveal('.reveal', {
+    duration: 1200,
+    distance: '50px',
+    origin: 'bottom',
+    easing: 'ease-in-out',
+    reset: true
+});
+</script>
+
+
+</body>
+</html>
